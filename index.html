@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>High-Tech Landscaping & Maintenance, LLC | Pelzer, SC</title>
+<meta name="description" content="Licensed & insured landscaping, hardscape, grading, and storm cleanup for Pelzer, Piedmont, Anderson, and the Upstate. Call (864) 221-1169.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%23122318'%2F%3E%3Ctext%20x%3D'32'%20y%3D'44'%20font-family%3D'Arial%2CHelvetica%2Csans-serif'%20font-weight%3D'800'%20font-size%3D'30'%20text-anchor%3D'middle'%3E%3Ctspan%20fill%3D'%23F4F7EE'%3EH%3C%2Ftspan%3E%3Ctspan%20fill%3D'%23E07C4F'%3ET%3C%2Ftspan%3E%3C%2Ftext%3E%3C%2Fsvg%3E">
+<script>
+  (function(){
+    if(!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      document.documentElement.classList.add('js-reveal');
+    }
+  })();
+</script>
+<style>
+
+  /* ============ Tokens ============ */
+  :root{
+    --bg:#F2F5EC;
+    --bg-alt:#E8EEDC;
+    --paper:#FFFFFF;
+    --ink:#171B14;
+    --ink-soft:#4B5142;
+    --pine:#1F3D2B;
+    --pine-deep:#122318;
+    --leaf:#3F6E33;
+    --clay:#AD4C29;
+    --clay-deep:#8A3B20;
+    --stripe-a:#A9CC85;
+    --stripe-b:#87B767;
+    --line:rgba(23,27,20,0.15);
+    --focus:#AD4C29;
+    --radius:3px;
+
+    --font-display:"Bahnschrift","Segoe UI Semibold","SF Compact Display",-apple-system,"Helvetica Neue",Arial,sans-serif;
+    --font-body:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+    --font-mono:"Cascadia Mono","SF Mono",Consolas,"Roboto Mono",ui-monospace,monospace;
+  }
+
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#12160E;
+      --bg-alt:#181D13;
+      --paper:#1B2117;
+      --ink:#ECEFE3;
+      --ink-soft:#B7C0A8;
+      --pine:#4A7C57;
+      --pine-deep:#0E1A11;
+      --leaf:#7FBE68;
+      --clay:#E07C4F;
+      --clay-deep:#B1552F;
+      --stripe-a:#2E4A26;
+      --stripe-b:#3C5E30;
+      --line:rgba(236,239,227,0.14);
+      --focus:#E07C4F;
+    }
+  }
+
+  /* ============ Reset ============ */
+  *,*::before,*::after{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.5;-webkit-font-smoothing:antialiased;}
+  img{max-width:100%;display:block;}
+  a{color:inherit;}
+  h1,h2,h3,p,ul,figure{margin:0;}
+  ul{padding:0;}
+  button{font-family:inherit;}
+  :focus-visible{outline:3px solid var(--focus);outline-offset:2px;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important;animation-iteration-count:1 !important;transition-duration:0.001ms !important;}
+  }
+
+  .skip-link{position:absolute;left:-9999px;top:0;background:var(--clay);color:#fff;padding:.6rem 1rem;z-index:200;}
+  .skip-link:focus{left:1rem;top:1rem;}
+
+  .wrap{max-width:1180px;margin:0 auto;padding:0 1.5rem;}
+  .eyebrow{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);}
+  .display{font-family:var(--font-display);font-weight:700;letter-spacing:.01em;text-transform:uppercase;color:var(--ink);}
+  section{padding:5rem 0;}
+  @media (max-width:720px){section{padding:3.2rem 0;}}
+
+  /* ============ Stripe signature ============ */
+  .stripe-band{
+    height:12px;
+    background-image:repeating-linear-gradient(90deg,var(--stripe-a) 0 22px, var(--stripe-b) 22px 44px);
+  }
+  .stripe-strip{
+    background-image:repeating-linear-gradient(90deg,var(--stripe-a) 0 40px, var(--stripe-b) 40px 80px);
+    color:#132316;
+  }
+
+  /* ============ Reveal on scroll (progressive enhancement — content is visible with no JS) ============ */
+  .reveal{opacity:1;}
+  html.js-reveal .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease, transform .5s ease;}
+  html.js-reveal .reveal.is-visible{opacity:1;transform:translateY(0);}
+
+  /* ============ Nav ============ */
+  header.site-nav{
+    position:sticky;top:0;z-index:100;
+    background:var(--bg);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-row{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1.5rem;max-width:1180px;margin:0 auto;gap:1rem;}
+  .brand{display:flex;flex-direction:column;line-height:1;text-decoration:none;}
+  .brand .b1{font-family:var(--font-display);font-weight:800;font-size:1.28rem;letter-spacing:.02em;}
+  .brand .b1 span{color:var(--clay);}
+  .brand .b2{font-family:var(--font-mono);font-size:.62rem;letter-spacing:.12em;color:var(--ink-soft);text-transform:uppercase;margin-top:.15rem;}
+  nav.links{display:flex;gap:1.6rem;align-items:center;}
+  nav.links a{font-family:var(--font-mono);font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;color:var(--ink-soft);}
+  nav.links a:hover{color:var(--clay);}
+  .nav-actions{display:flex;align-items:center;gap:.7rem;}
+  .call-btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    background:var(--clay);color:#fff;text-decoration:none;
+    font-family:var(--font-mono);font-size:.82rem;letter-spacing:.04em;
+    padding:.6rem 1rem;border-radius:var(--radius);white-space:nowrap;
+  }
+  .call-btn:hover{background:var(--clay-deep);}
+  .menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:var(--radius);width:2.4rem;height:2.4rem;cursor:pointer;color:var(--ink);}
+  @media (max-width:860px){
+    nav.links{position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;padding:1rem 1.5rem 1.5rem;gap:1rem;border-bottom:1px solid var(--line);display:none;}
+    nav.links.open{display:flex;}
+    .menu-toggle{display:inline-flex;align-items:center;justify-content:center;}
+  }
+  @media (max-width:480px){
+    .brand .b2{display:none;}
+    .call-btn{font-size:.72rem;padding:.55rem .75rem;}
+  }
+
+  /* ============ Hero ============ */
+  .hero{
+    position:relative;
+    background:linear-gradient(115deg, rgba(18,26,15,.86) 0%, rgba(18,26,15,.55) 45%, rgba(18,26,15,.28) 100%), url("images/hero-stock-mow-stripes.jpg");
+    background-size:cover;background-position:center;
+    color:#F4F7EE;
+    padding:5.5rem 0 4rem;
+  }
+  .hero-inner{max-width:780px;}
+  .hero .eyebrow{color:#C9DDA8;}
+  .hero h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.05;margin:.7rem 0 1.1rem;color:#fff;}
+  .hero p.sub{font-size:1.05rem;color:#DCE6CE;max-width:34rem;margin-bottom:1.8rem;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2.2rem;}
+  .btn-primary{
+    background:var(--clay);color:#fff;text-decoration:none;font-family:var(--font-mono);
+    font-size:.92rem;letter-spacing:.03em;padding:.85rem 1.4rem;border-radius:var(--radius);
+  }
+  .btn-primary:hover{background:var(--clay-deep);}
+  .btn-secondary{
+    background:transparent;border:1px solid rgba(255,255,255,.55);color:#fff;text-decoration:none;
+    font-family:var(--font-mono);font-size:.92rem;letter-spacing:.03em;padding:.85rem 1.4rem;border-radius:var(--radius);
+  }
+  .btn-secondary:hover{border-color:#fff;background:rgba(255,255,255,.08);}
+  .trust-row{display:flex;flex-wrap:wrap;gap:.5rem .6rem;}
+  .trust-chip{
+    font-family:var(--font-mono);font-size:.66rem;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);color:#EDF2E3;
+    padding:.3rem .55rem;border-radius:var(--radius);
+  }
+
+  /* ============ Section headers ============ */
+  .sec-head{max-width:44rem;margin-bottom:2.6rem;}
+  .sec-head h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:.5rem 0 .8rem;}
+  .sec-head p{color:var(--ink-soft);font-size:1rem;max-width:38rem;}
+
+  /* ============ Services ============ */
+  .svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+  @media (max-width:780px){.svc-grid{grid-template-columns:1fr;}}
+  .svc-card{
+    background:var(--paper);border-left:4px solid var(--pine);
+    padding:1.6rem 1.7rem;border-radius:0 var(--radius) var(--radius) 0;
+  }
+  .svc-card:nth-child(odd){border-left-color:var(--clay);}
+  .svc-card h3{font-family:var(--font-display);font-size:1.15rem;text-transform:uppercase;letter-spacing:.02em;margin:.4rem 0 .9rem;}
+  .svc-card ul{display:flex;flex-direction:column;gap:.5rem;}
+  .svc-card li{position:relative;padding-left:1.1rem;color:var(--ink-soft);font-size:.96rem;}
+  .svc-card li::before{
+    content:"";position:absolute;left:0;top:.42em;width:7px;height:7px;
+    background:var(--clay);transform:rotate(45deg);
+  }
+  .svc-card:nth-child(even) li::before{background:var(--pine);}
+  .svc-intro{max-width:46rem;color:var(--ink-soft);margin:-1rem 0 2.4rem;font-size:1rem;}
+
+  /* ============ Stats strip ============ */
+  .stats-strip{padding:0;}
+  .stats-inner{
+    background:var(--pine-deep);
+    background-image:repeating-linear-gradient(90deg, rgba(169,204,133,.14) 0 40px, rgba(135,183,103,.14) 40px 80px), linear-gradient(var(--pine-deep),var(--pine-deep));
+    padding:3rem 0;
+  }
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center;}
+  @media (max-width:780px){.stats-grid{grid-template-columns:repeat(2,1fr);}}
+  .stat b{display:block;font-family:var(--font-mono);font-size:clamp(1.8rem,4vw,2.6rem);color:#fff;}
+  .stat span{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#B9CFA4;}
+
+  /* ============ About ============ */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start;}
+  @media (max-width:820px){.about-grid{grid-template-columns:1fr;}}
+  .about-grid p{color:var(--ink-soft);margin-bottom:1rem;font-size:1.02rem;}
+  .quote-card{
+    background:var(--paper);border-radius:var(--radius);padding:1.6rem;border:1px solid var(--line);
+  }
+  .quote-card p{font-family:var(--font-display);font-size:1.15rem;font-style:normal;text-transform:none;color:var(--ink);letter-spacing:0;font-weight:600;margin-bottom:.8rem;}
+  .quote-card cite{font-family:var(--font-mono);font-size:.78rem;color:var(--ink-soft);letter-spacing:.03em;}
+
+  /* ============ Gallery ============ */
+  .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+  @media (max-width:900px){.gallery-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.gallery-grid{grid-template-columns:1fr;}}
+  figure.g-item{margin:0;background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;}
+  figure.g-item img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  figure.g-item figcaption{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;padding:.7rem .8rem;color:var(--ink-soft);}
+
+  /* ============ Reviews ============ */
+  .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  @media (max-width:900px){.review-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:600px){.review-grid{grid-template-columns:1fr;}}
+  .review-card{background:var(--paper);border-left:3px solid var(--leaf);padding:1.4rem 1.5rem;border-radius:0 var(--radius) var(--radius) 0;display:flex;flex-direction:column;gap:.9rem;}
+  .stars{color:var(--clay);font-size:.9rem;letter-spacing:2px;}
+  .review-card p{font-size:.96rem;color:var(--ink);}
+  .review-card cite{font-family:var(--font-mono);font-size:.75rem;color:var(--ink-soft);letter-spacing:.03em;}
+  .nd-badge{
+    display:inline-flex;align-items:center;gap:.5rem;margin-top:2.2rem;
+    font-family:var(--font-mono);font-size:.8rem;color:var(--ink-soft);
+    border:1px dashed var(--line);padding:.6rem 1rem;border-radius:var(--radius);
+  }
+
+  /* ============ Area ============ */
+  .area-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;}
+  @media (max-width:820px){.area-grid{grid-template-columns:1fr;}}
+  .area-list{display:flex;flex-wrap:wrap;gap:.6rem;}
+  .area-chip{font-family:var(--font-mono);font-size:.82rem;letter-spacing:.03em;padding:.5rem .85rem;background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);}
+
+  /* ============ Quote / Contact ============ */
+  .quote-section{background:var(--pine-deep);color:#F0F4E9;}
+  .quote-section .eyebrow{color:#B9CFA4;}
+  .quote-section h2{color:#fff;}
+  .quote-cta{max-width:32rem;text-align:center;margin:0 auto;}
+  .phone-huge{font-family:var(--font-mono);font-size:clamp(1.9rem,4.4vw,2.7rem);color:#fff;text-decoration:none;display:inline-block;margin:.6rem 0 1rem;}
+  .contact-lines{font-size:.98rem;color:#C9D7B8;line-height:1.8;}
+  .contact-lines a{color:#EDD9C9;text-decoration:underline;}
+  .quote-call-btn{display:inline-block;margin-top:1.6rem;}
+  .hours-table{font-family:var(--font-mono);font-size:.85rem;margin-top:1.8rem;border-top:1px solid rgba(255,255,255,.15);padding-top:1rem;}
+  .hours-table div{display:flex;justify-content:space-between;padding:.28rem 0;color:#C9D7B8;max-width:20rem;margin:0 auto;}
+
+  /* ============ Footer ============ */
+  footer{background:var(--pine-deep);color:#C9D7B8;padding:2.6rem 0 1.6rem;border-top:1px solid rgba(255,255,255,.1);}
+  .footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2rem;}
+  @media (max-width:780px){.footer-grid{grid-template-columns:1fr;gap:1.6rem;}}
+  footer h4{font-family:var(--font-mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:#8FAE7A;margin-bottom:.8rem;}
+  footer .b1{font-family:var(--font-display);font-size:1.15rem;color:#fff;text-transform:uppercase;}
+  footer p, footer li{font-size:.88rem;line-height:1.7;}
+  footer ul{list-style:none;}
+  .footer-bottom{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);font-size:.78rem;color:#7C8C6E;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="nav-row">
+    <a class="brand" href="#top">
+      <span class="b1">HIGH-<span>TECH</span></span>
+      <span class="b2">Landscaping &amp; Maintenance<span class="llc">, LLC</span></span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Area</a>
+      <a href="#quote">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="call-btn" href="tel:8642211169">CALL (864) 221-1169</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">PELZER, SC — SERVING THE UPSTATE</p>
+      <h1 class="display">Straight lines. Fair prices. No no-shows.</h1>
+      <p class="sub">High-Tech Landscaping &amp; Maintenance keeps Upstate SC properties cut, graded, and built right — weekly mowing to retaining walls, storm cleanup to sod, residential and commercial. David Keefe and his crew show up when they say they will.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="tel:8642211169">Call (864) 221-1169</a>
+        <a class="btn-secondary" href="#quote">Get a Free Quote</a>
+      </div>
+      <div class="trust-row">
+        <span class="trust-chip">5.0★ Google — 16 Reviews</span>
+        <span class="trust-chip">Licensed &amp; Insured</span>
+        <span class="trust-chip">Open 7 Days</span>
+        <span class="trust-chip">Residential + Commercial</span>
+      </div>
+    </div>
+  </section>
+  <div class="stripe-band" aria-hidden="true"></div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">What We Handle</p>
+        <h2 class="display">One crew. Every job on the property.</h2>
+      </div>
+      <p class="svc-intro reveal">Most lawn guys stop at mowing. High-Tech runs the whole property — maintenance, hardscape, grading, cleanup, and the seasonal jobs everyone forgets about — so you're not juggling five different contractors to keep a yard looking right.</p>
+
+      <div class="svc-grid">
+        <div class="svc-card reveal">
+          <p class="eyebrow">Maintenance</p>
+          <h3>Lawn &amp; Grounds</h3>
+          <ul>
+            <li>Mowing, trimming &amp; edging</li>
+            <li>Aeration &amp; overseeding</li>
+            <li>Gutter clean-outs</li>
+            <li>Shrub &amp; holly pruning</li>
+          </ul>
+        </div>
+        <div class="svc-card reveal">
+          <p class="eyebrow">Hardscape &amp; Installs</p>
+          <h3>Build &amp; Plant</h3>
+          <ul>
+            <li>Retaining walls</li>
+            <li>Stone &amp; rock landscaping</li>
+            <li>Driveway &amp; walkway paving</li>
+            <li>Sod installation</li>
+            <li>Tree &amp; shrub planting</li>
+            <li>Garden bed design</li>
+          </ul>
+        </div>
+        <div class="svc-card reveal">
+          <p class="eyebrow">Grading, Cleanup &amp; Storm Response</p>
+          <h3>Dirt &amp; Debris</h3>
+          <ul>
+            <li>Yard grading &amp; resloping</li>
+            <li>Yard leveling</li>
+            <li>Stump grinding</li>
+            <li>Property clean-ups</li>
+            <li>Yard debris removal</li>
+            <li>Storm cleanup</li>
+          </ul>
+        </div>
+        <div class="svc-card reveal">
+          <p class="eyebrow">Seasonal &amp; Extras</p>
+          <h3>Year-Round Add-Ons</h3>
+          <ul>
+            <li>Irrigation install &amp; repair</li>
+            <li>Irrigation winterization</li>
+            <li>Power washing</li>
+            <li>Holiday light hanging</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-strip">
+    <div class="stats-inner">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat reveal"><b>5.0</b><span>Google Rating</span></div>
+          <div class="stat reveal"><b>16</b><span>Verified Reviews</span></div>
+          <div class="stat reveal"><b>7</b><span>Days Open Weekly</span></div>
+          <div class="stat reveal"><b>12+</b><span>Upstate Neighborhoods</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <p class="eyebrow">Who's Running It</p>
+        <h2 class="display" style="font-size:clamp(1.5rem,3vw,2.1rem);margin:.5rem 0 1rem;">Run by someone who answers the phone.</h2>
+        <p>David Keefe owns and operates High-Tech Landscaping &amp; Maintenance out of Pelzer — no call center, no rotating crews you've never met. When a customer leaves a review, David's the one replying to it, and when a job comes in, he's the one who quotes it.</p>
+        <p>That's the pattern neighbors keep describing: quotes called back within fifteen minutes, jobs finished same-day or next-day, and a crew that leaves the property cleaner than they found it. Licensed and insured, working residential yards and commercial properties across the Upstate.</p>
+      </div>
+      <div class="quote-card reveal">
+        <p>"David and his crew are great, VERY knowledgeable, and have an eye for detail. The pricing is amazingly affordable and MORE then fair!"</p>
+        <cite>— Ken Blystone, Local Guide, Google Reviews</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="work" style="background:var(--bg-alt);">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Recent Work</p>
+        <h2 class="display">See it on the ground.</h2>
+      </div>
+      <div class="gallery-grid">
+        <figure class="g-item reveal">
+          <img src="images/hardscape-deck-retaining-wall.jpg" alt="Wooden deck stairs and stone retaining wall built beside an above-ground pool, with a fresh rock-mulch landscape bed." loading="lazy">
+          <figcaption>Hardscape — Deck, Retaining Wall &amp; Rock Bed</figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="images/grading-pool-excavation.jpg" alt="Pool site graded and excavated in Upstate South Carolina red clay, with equipment staged nearby." loading="lazy">
+          <figcaption>Grading — Pool Site Prep In Red Clay</figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="images/landscape-bed-mulch-tree-ring.jpg" alt="Mature shade tree with a freshly mulched, stone-edged tree ring in a large lawn." loading="lazy">
+          <figcaption>Bed Install — Mulched Tree Ring, Stone Edge</figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="images/commercial-field-mowing.jpg" alt="Large athletic field with crisp mowing stripes, a soccer goal, and marker cones." loading="lazy">
+          <figcaption>Commercial Mowing — Striped Athletic Field</figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="images/power-washed-deck.jpg" alt="Wooden deck and steps mid power-wash, still wet, next to a home's back porch." loading="lazy">
+          <figcaption>Power Washing — Deck Restoration</figcaption>
+        </figure>
+        <figure class="g-item reveal">
+          <img src="images/lawn-stripes-closeup.jpg" alt="A hedge-lined lawn path with crisp, even mowing stripes leading to a garden archway." loading="lazy">
+          <figcaption>Maintenance — Precision Stripe Mowing</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">What Neighbors Say</p>
+        <h2 class="display">5.0 stars. Real jobs.</h2>
+      </div>
+      <div class="review-grid">
+        <div class="review-card reveal">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+          <p>"Contacted via google's 'Request a Quote,' and they called within 15 minutes. They came by and were able to get it done within an hour! Polite, professional, did an excellent job, and at a more than reasonable price."</p>
+          <cite>— Andrew La Croix, Local Guide</cite>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+          <p>"Came out same day to give us a really reasonable quote on a project. They came the next day to complete it and did a great job! Very helpful and gave us some useful tips on lawn and garden care."</p>
+          <cite>— Emily Sims</cite>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+          <p>"These guys do a great job! Attention to details and they go above and beyond when it comes to landscaping services. Reasonably priced, dependable, and a pleasure to do business with."</p>
+          <cite>— John Crowley</cite>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+          <p>"My Company Uses them and they are the best we have had. Friendly, hard working and leaves the property looking amazing. Thank you!"</p>
+          <cite>— Natosha Hiltibran</cite>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+          <p>"Has been doing my lawn and every time I get home from work to see it, I'm happy to have them on my team! Good price and excellent customer service!"</p>
+          <cite>— Spaz Hopp</cite>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars" role="img" aria-label="Rated 5 out of 5 stars"><span aria-hidden="true">★★★★★</span></div>
+          <p>"High-Tech Landscaping has gained a new regular customer. David and his crew are VERY knowledgeable, and have an eye for detail."</p>
+          <cite>— Ken Blystone, Local Guide</cite>
+        </div>
+      </div>
+      <div class="nd-badge reveal">Nextdoor Neighborhood Favorite in 12+ Upstate communities</div>
+    </div>
+  </section>
+
+  <!-- AREA -->
+  <section id="area" style="background:var(--bg-alt);">
+    <div class="wrap area-grid">
+      <div class="reveal">
+        <p class="eyebrow">Where We Work</p>
+        <h2 class="display" style="font-size:clamp(1.5rem,3vw,2.1rem);margin:.5rem 0 1rem;">Serving the Upstate.</h2>
+        <p style="color:var(--ink-soft);">Based in Pelzer and running jobs across Anderson and Greenville counties. If you're not sure whether you're in range, call — David quotes most jobs the same week.</p>
+      </div>
+      <div class="area-list reveal">
+        <span class="area-chip">Pelzer</span>
+        <span class="area-chip">Piedmont</span>
+        <span class="area-chip">Anderson</span>
+        <span class="area-chip">Williamston</span>
+        <span class="area-chip">Easley</span>
+        <span class="area-chip">Powdersville</span>
+        <span class="area-chip">West Greenville County</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE / CONTACT -->
+  <section id="quote" class="quote-section">
+    <div class="wrap quote-cta reveal">
+      <p class="eyebrow">Get Started</p>
+      <h2 class="display" style="font-size:clamp(1.5rem,3vw,2.1rem);margin:.5rem 0 .3rem;">Free quotes, usually the same week.</h2>
+      <a class="phone-huge" href="tel:8642211169">(864) 221-1169</a>
+      <p class="contact-lines">
+        Call or text anytime during business hours, or email:<br>
+        <a href="mailto:hightechlandscapingmaintenance@gmail.com">hightechlandscapingmaintenance@gmail.com</a><br>
+        119 Arden Rd, Pelzer, SC 29669
+      </p>
+      <a class="btn-primary quote-call-btn" href="tel:8642211169">Call For A Free Quote</a>
+      <div class="hours-table">
+        <div><span>Mon – Fri</span><span>7:00 AM – 5:00 PM</span></div>
+        <div><span>Sat – Sun</span><span>9:00 AM – 5:00 PM</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <div class="b1">High-Tech Landscaping &amp; Maintenance, LLC</div>
+      <p>119 Arden Rd<br>Pelzer, SC 29669</p>
+      <p>Licensed &amp; Insured</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p><a href="tel:8642211169">(864) 221-1169</a></p>
+      <p><a href="mailto:hightechlandscapingmaintenance@gmail.com">hightechlandscapingmaintenance@gmail.com</a></p>
+      <p>Mon–Fri 7am–5pm<br>Sat–Sun 9am–5pm</p>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li>Lawn &amp; grounds maintenance</li>
+        <li>Hardscape &amp; installs</li>
+        <li>Grading &amp; heavy work</li>
+        <li>Cleanup &amp; storm response</li>
+        <li>Irrigation &amp; seasonal</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 High-Tech Landscaping &amp; Maintenance, LLC</span>
+    <span>Pelzer, SC — Serving the Upstate</span>
+  </div>
+</footer>
+
+<script>
+  // mobile menu
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ navLinks.classList.remove('open'); });
+  });
+
+  // scroll reveal (only matters when html.js-reveal is set — see head script)
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){ entry.target.classList.add('is-visible'); obs.unobserve(entry.target); }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(function(el){ obs.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('is-visible'); });
+  }
+</script>
+</body>
+</html>
